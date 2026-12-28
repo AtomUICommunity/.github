@@ -38,13 +38,14 @@ We hold three beliefs:
 
 ## Projects
 
-Eight projects, one foundation: an AI coding client and the streaming text layer behind it,
-native tools for everyday developer work, and a cycle-accurate emulator that shows how far the
-foundation reaches.
+Explore how the community uses AtomUI to run coding agents side by side, design databases
+visually, and emulate the NES one clock cycle at a time.
 
 | Project | What it is |
 | --- | --- |
-| [TKCode](https://github.com/AtomUICommunity/TKCode) | A desktop client for AI coding agents — software for the AI era, built on our foundation. |
+| [TermFold](https://github.com/AtomUICommunity/TermFold) | A cross-platform terminal with split panes and persistent sessions for shells and AI coding agents. |
+| [MsgAgentBridge](https://github.com/AtomUICommunity/MsgAgentBridge) | Sends selected WeChat and WeCom messages and images to a new or existing conversation in Codex or an ACP-compatible client. |
+| [Modelyx](https://github.com/AtomUICommunity/Modelyx) | A visual data modeling tool for desktop and web. Design schemas with entity-relationship diagrams or import models from databases and SQL scripts. |
 | [StreamMark](https://github.com/AtomUICommunity/StreamMark) | A native, streaming-first Markdown renderer for Avalonia — the text layer behind AI chat experiences. |
 | [CxShell](https://github.com/AtomUICommunity/CxShell) | A cross-platform remote session client: terminals, file transfer, server monitoring and remote desktops in one workspace. |
 | [AtomBox](https://github.com/AtomUICommunity/AtomBox) | A cross-platform remote storage manager for OSS, FTP/SFTP and WebDAV — browse, transfer and track files in one workspace. |
